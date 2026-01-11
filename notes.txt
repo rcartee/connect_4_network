@@ -1,0 +1,36 @@
+first of all, the game is coded to not lose. if you can draw, the old player wins.
+essentially, the challenger must win twice.
+
+
+start of testing: 
+
+i think there is a bug in the system. when the first and second rows are filled, the game thinks that the game is tied. the bots have figured out how to do this, so they just spam the first and second columns and never lose. jerry
+so yeah, essentially if the first and last columns are full, and everything else is zero, then the game cant decide which move to make for you, and then it just thinks the board is filled and gives up. funny wayu how the engine figured out how to always not lose like that
+im going to patch out this exploit
+
+
+oh wow, there are a significantly higher number of replacements (successors found)
+wait no its doing the same thing 
+bruhuhhhhhhhh
+
+
+after playing against itself, it is so bad at the game that it is actually worse than just randomly picking pieces :skull:
+
+i should really add a more continuous heuristic
+
+added a more continuous heuristic
+just lost to my bot, im a moron it was a free win
+
+
+ok i think i might need a better heuristic
+trained 42-70-70-something-20-7 and it worked pretty well winning ~60%? of games vs random which is honestly
+still pretty bad, always went in the middle which is kinda cool. honestly still kinda sucked though.has a very like, 
+weird way of playing the game. it makes like, generally (?) good moves but lacks clear understanding of what is going on
+kind of like it is just making random moves with like, a tiny bit of knowledge of what is happening. 
+
+i actually got someone to lose to the bot wihch is pretty surprising. that being said, they didnt knwo that hte bot sucks at the game, and once they knew they could easily just go for a connect four without being stopped, they easily won
+
+
+    ok yeah the robot that i manually programmed is way way better, its not even close...
+
+    the good network uses bounded relu -> unbounded relu on output layer, 42-70-70-40-20-7
